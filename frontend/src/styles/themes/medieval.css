@@ -1,0 +1,142 @@
+.theme-medieval {
+  --color-primary: #92400e;
+  --color-primary-dark: #78350f;
+  --color-secondary: #059669;
+  --color-accent: #d97706;
+  
+  --color-bg-dark: #1c1917;
+  --color-bg: #292524;
+  --color-bg-light: #44403c;
+  --color-bg-lighter: #57534e;
+  
+  --color-text: #f5f5f4;
+  --color-text-muted: #a8a29e;
+  --color-text-light: #d6d3d1;
+  
+  --font-serif: 'Playfair Display', 'Times New Roman', serif;
+  
+  .card {
+    border: 1px solid var(--color-bg-lighter);
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.3);
+    
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    }
+  }
+  
+  .btn {
+    border: 2px solid var(--color-bg-lighter);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    
+    &.btn-primary {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      
+      &:hover {
+        border-color: var(--color-accent);
+      }
+    }
+  }
+  
+  .header {
+    background: linear-gradient(to bottom, var(--color-bg-dark), var(--color-bg));
+    border-bottom: 3px solid var(--color-primary);
+    
+    .logo {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+  }
+  
+  .recipe-card {
+    background: linear-gradient(145deg, var(--color-bg), var(--color-bg-light));
+    border: 2px solid var(--color-bg-lighter);
+    position: relative;
+    
+    &::after {
+      content: '⏳';
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: var(--color-primary);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2em;
+      box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
+    }
+  }
+  
+  .plant-container {
+    border: 3px solid var(--color-primary);
+    background: linear-gradient(135deg, #1c1917, #292524);
+    
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%2392400e' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+      opacity: 0.3;
+      pointer-events: none;
+    }
+  }
+  
+  .sound-canvas {
+    background: linear-gradient(135deg, #1c1917, #292524);
+    border: 2px solid var(--color-bg-lighter);
+    
+    .sound-particle {
+      border: 2px solid var(--color-primary);
+      background: radial-gradient(circle at 30% 30%, var(--color-primary), transparent);
+      
+      &::before {
+        content: '♪';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 0.8em;
+      }
+    }
+  }
+  
+  .evolution-stage {
+    .stage-marker {
+      border: 3px solid var(--color-primary);
+      background: linear-gradient(135deg, var(--color-bg-light), var(--color-bg));
+      box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+      
+      &.current {
+        background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+        color: white;
+      }
+    }
+  }
+  
+  .historical-timeline {
+    position: relative;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(to bottom, var(--color-primary), var(--color-secondary));
+      border-radius: 2px;
+    }
+  }
+}
